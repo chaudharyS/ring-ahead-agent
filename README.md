@@ -13,6 +13,8 @@ Drop-off questions (which building, what's the gate code, leave it or hand it ov
 
 > The handoff question is asked at the wrong time (arrival), by the wrong person (a driving delivery partner), through the wrong channel (a text nobody sees).
 
+Market research, opportunity sizing, requirements and metrics: **[PRD](docs/prd.md)**. What I learned building and testing it: **[one-pager](docs/one-pager.md)**.
+
 ## How it works
 
 1. The delivery partner marks an order **picked up**.
