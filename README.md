@@ -83,6 +83,19 @@ Every order has a timeline like this one: no answer, text sent, retry in 75 s, s
 
 The screenshot is the full run history, failures included. The earlier chat run with 1 failed scenario was a flawed test, not the agent (the tester invented an address); the failed voice run is the voicemail case above.
 
+## The platform pattern
+
+The engine is a reusable **time-boxed decision call**: a trigger, variables, one decision schema, a time window, and a fallback if nobody answers. Delivery handoff is one template. Others plug into the same pieces.
+
+| | Delivery handoff (built) | Grocery substitution | Waitlist slot |
+|---|---|---|---|
+| Trigger | Picked up + rules say call | Item out of stock | Earlier slot opens |
+| Decision | `submit_handoff_decision` | approve / alternative / refund | accept / decline |
+| Window | Before arrival | While the picker is in the aisle | Until someone else takes it |
+| No answer | Text → existing note | Saved preference → refund | Call next on the list |
+
+Only delivery handoff is built; the other two are what the same engine would do.
+
 ## Architecture
 
 ```
