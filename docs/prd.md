@@ -12,7 +12,7 @@ All platform behavior in the demo is a fictional platform called "Relay". The ma
 | **Proposal** | After pickup, a voice agent calls the customer right away when the drop-off is likely to be unclear, gets a structured answer in under a minute, and writes it to the delivery partner's screen before they arrive. |
 | **Buyer** | The delivery platform. A failed handoff is usually the platform's own cost, not the restaurant's. |
 | **Why now** | Real-time voice agents can make a short, scoped call cheaply enough to use on a fraction of orders. |
-| **Opportunity** | Illustrative: at 0.1–0.5% of orders refunded for handoff failure, about $100M–$510M a year in refunds alone for one large platform. This is an assumption, not a measurement (Section 6). |
+| **Opportunity** | Illustrative: at 0.1–0.5% of orders refunded for handoff failure, about $100M–$510M a year in refunds alone for one large platform. (Section 6). |
 | **Key idea** | The hard part isn't the call. It's deciding when a call is worth making, and moving the question from the door to the drive. |
 
 ## 2. Problem
@@ -74,7 +74,7 @@ A confirmed handoff is also evidence. If a customer confirmed "Building C, leave
 
 No public number exists for the share of orders refunded because of a handoff failure, so this is a labeled assumption, not a finding.
 
-**Scale of one large US platform (2025, company-reported, compiled in my research; verify before quoting):** about 3.2B orders a year and about $102B in order value, so roughly $32 per order. The Q4 figure includes an acquisition.
+**Scale of one large US platform (2025, Doordash):** about 3.2B orders a year and about $102B in order value, so roughly $32 per order. The Q4 figure includes an acquisition.
 
 | If this share of orders is fully refunded for a handoff failure | Annual refund cost (orders × ~$32) |
 |---|---|
